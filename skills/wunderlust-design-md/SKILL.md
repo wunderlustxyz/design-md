@@ -44,11 +44,13 @@ Pick one `id` (the folder name):
 - `billguo-me`: A designer portfolio built around tilted postage stamps on cream paper.
 - `brilliant`: A math and coding learning page with a fan of tilted exercise cards.
 - `butter`: A browser-based video editor with effect blocks and a 3D keychain hero.
+- `cindyly-design`: A product designer's portfolio with a Tamagotchi-style pet hero and a dock of works, quests and profile.
 - `daikifujita-com`: A Tokyo web designer portfolio with a chrome 3D crystal and a dark 'dream' mode.
 - `dason-luo`: A portfolio with an oversized white greeting on electric blue.
 - `dont-look-up-game`: A browser game where a giant billionaire stands over a crowd of tiny hand-drawn figures.
 - `exo-ape`: A digital studio site with a giant title over a photo and a showreel button split in two.
 - `general-admission`: A Tampa contemporary art gallery site: a white canvas, tiny artwork thumbnails and a huge wordmark.
+- `georgedo`: A freelancer's portfolio as a chaptered scroll through a misty 3D desert with a glowing road, on dark navy.
 - `james-chugh`: A product designer's portfolio as a painted valley with an interactive map.
 - `kode-sports-club`: A virtual tour of a club in Cairo, walking a 3D park with an avatar.
 - `lando-norris`: The official site of driver Lando Norris, with a vertical layout and helmet visors that swap on hover.
@@ -59,15 +61,18 @@ Pick one `id` (the folder name):
 - `montfort`: A commodity trading group site that opens on snowy peaks in cloud, with a widely spaced logo.
 - `nasa-eyes-solar-system`: A 3D solar system with orbits, spacecraft and a time slider.
 - `neal-fun`: Browser games and experiments, presented as a stack of cards each with its own icon cluster.
+- `noomo-storytelling`: A digital storytelling agency site with a pastel feather in motion and a huge italic headline along the bottom edge.
 - `operator-template`: A Framer portfolio template with a halftone grid and red-and-black project blocks.
 - `palmer-dinnerware`: A dinnerware site with a draggable plate showcase and a dense product grid.
 - `pangram-pangram`: A font store whose home is a stack of full-width banners, one per family.
 - `pasqua-wines`: A wine site that opens on a vineyard painting, then becomes a 3D palace of rooms.
 - `passport-hotel-vercel-app`: A hotel in Goa with a flat green hero, an illustrated door and a cream panel.
+- `pear`: An Oslo studio site where a neoclassical painting dissolves into pixels on scroll, under halftone type.
 - `shopify-winter-2026`: Shopify's semiannual launch page, with a remixed painting and mixed update cards.
 - `slosh-seltzer`: A fictional seltzer brand with a 3D can you open by its tab.
 - `son-daven`: A Carpathian resort-hotel site built from vertical-line images, like woven print, in beige on brown.
 - `twomuch-studio`: A studio portfolio with a tumbling pile of 3D objects and a project grid.
+- `urjasrivastava-com`: A designer's portfolio opening on a hand-drawn studio room, with pinned cards and a plant you water.
 - `weird-folders`: Folder icon packs themed as everyday objects, such as a VHS tape or a pizza box.
 - `windowswap`: Ten-minute videos of people's windows around the world, billed as the calmest place on the internet.
 - `ysuriadesign`: A design engineer's WebGL portfolio, with a torn-paper intro and a red scene.
