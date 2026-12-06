@@ -14,6 +14,7 @@
 <p align="center">
   <a href="#install">Install</a> ·
   <a href="#use-one-by-hand">Use by hand</a> ·
+  <a href="#add-wunderlust-to-your-agent">Add to your agent</a> ·
   <a href="#styles">Styles</a> ·
   <a href="#free-mcp-server">MCP</a> ·
   <a href="#credit-and-removal">Credit</a> ·
@@ -56,6 +57,16 @@ The skill lives in [`skills/wunderlust-design-md`](skills/wunderlust-design-md/S
 You can also mention the file directly (for example `@DESIGN.md` in Cursor) or point to it from your `AGENTS.md` or `CLAUDE.md`.
 
 Use the style with your own brand, copy and images. These files describe a feel. They do not include anyone's logos, text, images or code.
+
+## Add Wunderlust to your agent
+
+This repo is a set of ready-made styles. To let your agent search the rest of the Wunderlust library while it builds, run:
+
+```bash
+npx github:wunderlustxyz/init
+```
+
+The command finds Claude Code, Cursor and Codex on your machine, shows the change, and asks before writing. Use `--dry-run` to look first, and `--client cursor` (or `claude` or `codex`) to add it to one agent only.
 
 ## What is DESIGN.md?
 
@@ -150,6 +161,21 @@ Click a preview to open its `DESIGN.md`.
 <tr>
 <td width="33%" valign="top"><a href="styles/ysuriadesign/DESIGN.md"><img src="styles/ysuriadesign/preview.png" width="100%" alt="Yogi Suria palette and type preview"></a><br><b><a href="styles/ysuriadesign/DESIGN.md">Yogi Suria</a></b><br>A design engineer&#x27;s WebGL portfolio, with a torn-paper intro and a red scene.<br><sub>Geist</sub><br><sub>Credit: <a href="https://ysuriadesign.co/">ysuriadesign.co</a> · <a href="https://wunderlust.xyz/r/ysuriadesign?utm_source=github&utm_campaign=guerrilla-design-md">Wunderlust card</a></sub></td>
 <td width="33%" valign="top"><a href="styles/twomuch-studio/DESIGN.md"><img src="styles/twomuch-studio/preview.png" width="100%" alt="Twomuch Studio palette and type preview"></a><br><b><a href="styles/twomuch-studio/DESIGN.md">Twomuch Studio</a></b><br>Twomuch studio portfolio with a grid of about 50 projects and blur-up loading.<br><sub>Business + ABCMonumentGrotesk</sub><br><sub>Credit: <a href="https://twomuch.studio">twomuch.studio</a> · <a href="https://wunderlust.xyz/r/twomuch-studio?utm_source=github&utm_campaign=guerrilla-design-md">Wunderlust card</a></sub></td>
+<td width="33%" valign="top"><a href="styles/exo-ape/DESIGN.md"><img src="styles/exo-ape/preview.png" width="100%" alt="Exo Ape palette and type preview"></a><br><b><a href="styles/exo-ape/DESIGN.md">Exo Ape</a></b><br>Digital studio site with a giant title over a Venice photo and a showreel button split in two.<br><sub>Lausanne-400 + Lausanne-300</sub><br><sub>Credit: <a href="https://www.exoape.com/">exoape.com</a> · <a href="https://wunderlust.xyz/r/exo-ape?utm_source=github&utm_campaign=guerrilla-design-md">Wunderlust card</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="styles/billguo-me/DESIGN.md"><img src="styles/billguo-me/preview.png" width="100%" alt="billguo.me palette and type preview"></a><br><b><a href="styles/billguo-me/DESIGN.md">billguo.me</a></b><br>Designer portfolio built around postage stamps.<br><sub>Exposure VAR + Söhne</sub><br><sub>Credit: <a href="https://billguo.me/">billguo.me</a> · <a href="https://wunderlust.xyz/r/billguo-me?utm_source=github&utm_campaign=guerrilla-design-md">Wunderlust card</a></sub></td>
+<td width="33%" valign="top"><a href="styles/daikifujita-com/DESIGN.md"><img src="styles/daikifujita-com/preview.png" width="100%" alt="daikifujita.com palette and type preview"></a><br><b><a href="styles/daikifujita-com/DESIGN.md">daikifujita.com</a></b><br>Web designer portfolio with an alternate &#x27;dream&#x27; mode and immersive 3D visuals.<br><sub>Noto Sans JP + Inter Tight</sub><br><sub>Credit: <a href="https://daikifujita.com">daikifujita.com</a> · <a href="https://wunderlust.xyz/r/daikifujita-com?utm_source=github&utm_campaign=guerrilla-design-md">Wunderlust card</a></sub></td>
+<td width="33%" valign="top"><a href="styles/dason-luo/DESIGN.md"><img src="styles/dason-luo/preview.png" width="100%" alt="Dason Luo palette and type preview"></a><br><b><a href="styles/dason-luo/DESIGN.md">Dason Luo</a></b><br>Portfolio with an oversized white greeting on blue.<br><sub>BN Sonic Regular + Work Sans</sub><br><sub>Credit: <a href="https://www.dasonluo.com/">dasonluo.com</a> · <a href="https://wunderlust.xyz/r/dason-luo?utm_source=github&utm_campaign=guerrilla-design-md">Wunderlust card</a></sub></td>
+</tr>
+</table>
+
+### Culture and galleries
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="styles/general-admission/DESIGN.md"><img src="styles/general-admission/preview.png" width="100%" alt="General Admission palette and type preview"></a><br><b><a href="styles/general-admission/DESIGN.md">General Admission</a></b><br>Tampa contemporary art gallery site, with an integrated shop.<br><sub>ABCMonumentGrotesk</sub><br><sub>Credit: <a href="https://www.generaladmission.house/">generaladmission.house</a> · <a href="https://wunderlust.xyz/r/general-admission?utm_source=github&utm_campaign=guerrilla-design-md">Wunderlust card</a></sub></td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -170,7 +196,7 @@ Want more than this repo? Agents can search the whole Wunderlust library through
 claude mcp add --transport http wunderlust https://wunderlust.xyz/api/mcp
 ```
 
-The server address is `https://wunderlust.xyz/api/mcp`, so you can add it to any client that supports remote MCP servers. The full Build Kit for each site (layout, motion and stack notes) is free on [Wunderlust](https://wunderlust.xyz?utm_source=github&utm_campaign=guerrilla-design-md) with a login.
+The server address is `https://wunderlust.xyz/api/mcp`, so you can add it to any client that supports remote MCP servers. Or run `npx github:wunderlustxyz/init` to add it for you. The full Build Kit for each site (layout, motion and stack notes) is free on [Wunderlust](https://wunderlust.xyz?utm_source=github&utm_campaign=guerrilla-design-md) with a login.
 
 ## Credit and removal
 

@@ -41,9 +41,14 @@ Then ask the agent (or continue) with a prompt such as: "Build a landing page th
 Pick one `id` (the folder name):
 
 - `akaru`: Tall black wordmark with colored project strips beside it, from the Lyon web agency site.
+- `billguo-me`: A designer portfolio built around tilted postage stamps on cream paper.
 - `brilliant`: A math and coding learning page with a fan of tilted exercise cards.
 - `butter`: A browser-based video editor with effect blocks and a 3D keychain hero.
+- `daikifujita-com`: A Tokyo web designer portfolio with a chrome 3D crystal and a dark 'dream' mode.
+- `dason-luo`: A portfolio with an oversized white greeting on electric blue.
 - `dont-look-up-game`: A browser game where a giant billionaire stands over a crowd of tiny hand-drawn figures.
+- `exo-ape`: A digital studio site with a giant title over a photo and a showreel button split in two.
+- `general-admission`: A Tampa contemporary art gallery site: a white canvas, tiny artwork thumbnails and a huge wordmark.
 - `james-chugh`: A product designer's portfolio as a painted valley with an interactive map.
 - `kode-sports-club`: A virtual tour of a club in Cairo, walking a 3D park with an avatar.
 - `lando-norris`: The official site of driver Lando Norris, with a vertical layout and helmet visors that swap on hover.
